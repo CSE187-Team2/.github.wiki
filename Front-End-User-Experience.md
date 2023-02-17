@@ -49,7 +49,7 @@ to the home page.
 * Top of items detail page also displays app bar with login and signup buttons when not logged in.
 * Items detail page app bar shows buttons to selling page, profile page, and logout button when logged in.
 
-# Items Search Page
+## Items Search Page
 
 * Sidebar with radio buttons to select categories and subcategories. The main page will filter items
 to show based on selected radio buttons.
