@@ -1,5 +1,3 @@
-# Front-End User Experience
-
 ## Home Page
 
 * The top of the home page displays all categories.
