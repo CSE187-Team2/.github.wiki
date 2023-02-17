@@ -12,7 +12,19 @@ makes home page show only items in that category/subcategory.
 ## Profile Page
 
 * Same as what we have right now, with one additional feature: a button to go
-back to the home page. 
+back to the home page.
+
+## Items Detail Page
+
+* This page shows the detail of the items.
+* Top of items page also displays app bar with login and signup buttons when not logged in.
+* Items page app bar shows buttons to selling page, profile page, and logout button when logged in.
+* Sidebar with a search bar to search for items. 
+
+## Register and Login Page
+
+* Same as what we have right now.
+
 
 
 
